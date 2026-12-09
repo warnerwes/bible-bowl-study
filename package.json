@@ -2,7 +2,7 @@
   "name": "bible-bowl-study",
   "private": true,
   "devDependencies": {
-    "playwright": "^1.52.0"
+    "playwright": "^1.65.2"
   },
   "scripts": {
     "test:wonders": "node scripts/test-wonders-mobile.mjs",
