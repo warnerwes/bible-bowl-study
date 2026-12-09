@@ -50,7 +50,7 @@ jobs:
           if [ -f data/vote-sink.json ]; then cp data/vote-sink.json _site/data/; fi
 
       - name: Configure Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
         with:
           # Auto-enable Pages (source = GitHub Actions) so no manual repo
           # setting is required before the first deploy.
