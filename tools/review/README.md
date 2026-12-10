@@ -4,7 +4,7 @@ Admin-only review workflow for the Corinthians pilot.
 
 ## Prerequisites
 
-- Node 20
+- Node 22
 - Application Default Credentials for `firebase-admin`
 - `GOOGLE_CLOUD_PROJECT` set to `bible-bowl-study` or another target project
 - `BBS_REVIEWER_ID` set for mutating commands
