@@ -3,15 +3,15 @@
   "private": true,
   "main": "src/index.js",
   "engines": {
-    "node": "22"
+    "node": "24"
   },
   "scripts": {
     "test": "node --test test/*.test.js",
     "test:rules": "node --test test/firestore-rules.test.mjs"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^5.0.2",
-    "firebase": "^12.19.0"
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.4.0"
   },
   "dependencies": {
     "firebase-admin": "^14.6.0",
