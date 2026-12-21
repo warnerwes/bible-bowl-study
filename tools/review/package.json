@@ -6,7 +6,7 @@
     "node": "22"
   },
   "dependencies": {
-    "firebase-admin": "^14.6.0"
+    "firebase-admin": "^14.7.0"
   },
   "scripts": {
     "test": "node --test test/"
